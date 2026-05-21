@@ -1,0 +1,10 @@
+streamlit
+transformers
+torch
+pdfplumber
+PyPDF2
+requests
+beautifulsoup4
+fpdf
+python-dotenv
+openai
